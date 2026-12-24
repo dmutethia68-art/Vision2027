@@ -1,0 +1,60 @@
+.coach-launcher, .coach-panel { font-family: Inter, sans-serif; }
+.coach-launcher {
+  position: fixed; z-index: 45; right: 1.25rem; bottom: 1.25rem; display: flex; align-items: center;
+  gap: .55rem; border: 1px solid #82b9ce; border-radius: 999px; padding: .8rem 1.05rem;
+  color: white; background: linear-gradient(135deg, #15394d, #176b69); font-weight: 600;
+  box-shadow: 0 8px 24px #142b4350; cursor: pointer; transition: transform .2s, box-shadow .2s;
+}
+.coach-launcher:hover { transform: translateY(-2px); box-shadow: 0 12px 28px #142b4360; }
+.coach-panel {
+  position: fixed; z-index: 45; right: 1.25rem; bottom: 5.7rem; width: min(26rem, calc(100vw - 2rem));
+  max-height: min(42rem, calc(100dvh - 7rem)); display: flex; flex-direction: column; overflow: hidden;
+  background: #f9faf8; color: #17243a; border: 1px solid #91aebc; border-radius: 1.15rem;
+  box-shadow: 0 18px 55px #142b4350; animation: coach-appear .2s ease-out;
+}
+.dark .coach-panel { background: #192a3b; color: #edf4f6; border-color: #446476; }
+.coach-header { display: flex; align-items: center; gap: .75rem; padding: 1rem; color: white; background: linear-gradient(120deg, #172b43, #17635e); }
+.coach-avatar { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border: 1px solid #ffffff45; border-radius: .8rem; color: #e2c586; background: #ffffff12; }
+.coach-header h2 { font-size: 1.1rem; font-weight: 700; margin: 0; }
+.coach-header p { font-size: .74rem; color: #d4e5e8; margin: .1rem 0 0; }
+.coach-icon-button { margin-left: auto; color: white; cursor: pointer; border: 0; background: transparent; padding: .4rem; }
+.coach-connection { display: flex; align-items: center; gap: .4rem; padding: .55rem 1rem; font-size: .78rem; color: #237063; background: #e3f0eb; }
+.dark .coach-connection { color: #b3e5d7; background: #25453f; }
+.coach-setup { padding: .85rem 1rem; font-size: .81rem; line-height: 1.45; border-bottom: 1px solid #809aab50; overflow-y: auto; }
+.coach-setup p { margin: .35rem 0; }
+.coach-setup a { color: #27836f; text-decoration: underline; }
+.dark .coach-setup a { color: #8bdbca; }
+.coach-setup code { display: block; padding: .4rem .6rem; border-radius: .4rem; background: #758a9925; }
+.coach-setup button, .coach-prompts button { cursor: pointer; border: 1px solid #769b9b; border-radius: .55rem; padding: .4rem .65rem; color: inherit; background: transparent; }
+.coach-setup small, .coach-controls small { display: block; margin-top: .35rem; font-size: .7rem; opacity: .8; line-height: 1.35; }
+.coach-chat { overflow-y: auto; min-height: 5rem; flex: 1 1 auto; padding: 1rem; display: flex; flex-direction: column; gap: .7rem; }
+.coach-welcome, .coach-message { font-size: .85rem; line-height: 1.5; }
+.coach-prompts { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .7rem; }
+.coach-prompts button { font-size: .75rem; }
+.coach-panel button:disabled { opacity: .5; cursor: not-allowed; }
+.coach-message { padding: .65rem .8rem; border-radius: .75rem; max-width: 94%; background: #7796aa20; overflow-wrap: anywhere; }
+.coach-message span { font-weight: 600; font-size: .68rem; opacity: .8; }
+.coach-message p { margin: .15rem 0 0; white-space: pre-wrap; }
+.coach-user { align-self: flex-end; background: #23836b24; }
+.coach-thinking, .coach-error { font-size: .78rem; }
+.coach-error { color: #b45135; }
+.coach-controls { border-top: 1px solid #809aab50; padding: .75rem 1rem; }
+.coach-share { display: flex; align-items: center; gap: .45rem; font-size: .8rem; font-weight: 600; }
+.coach-share input { accent-color: #23836b; }
+.coach-form { display: flex; align-items: flex-end; gap: .5rem; margin-top: .65rem; }
+.coach-form textarea { min-width: 0; flex: 1; resize: vertical; border: 1px solid #8198a9; border-radius: .6rem; padding: .55rem .65rem; background: transparent; color: inherit; font-size: .85rem; }
+.coach-form button { display: grid; place-items: center; border: 0; border-radius: .6rem; padding: .7rem; background: #23836b; color: white; cursor: pointer; }
+.coach-clear { font-size: .72rem; margin-top: .45rem; text-decoration: underline; cursor: pointer; color: inherit; }
+.coach-spin { animation: coach-rotate 1s linear infinite; }
+@keyframes coach-rotate { to { transform: rotate(360deg); } }
+@keyframes coach-appear { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .coach-panel, .coach-spin { animation: none; }
+  .coach-launcher { transition: none; }
+}
+@media (max-width: 480px) {
+  .coach-launcher, .coach-panel { right: 1rem; }
+  .coach-launcher { bottom: 1rem; }
+  .coach-panel { bottom: 5.2rem; }
+}
+

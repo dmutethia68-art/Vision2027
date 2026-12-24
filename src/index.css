@@ -1,0 +1,16 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/playfair-display/700.css";
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-navy: #17243A;
+  --color-ivory: #F5F2EA;
+  --color-emerald: #23836B;
+  --color-gold: #C6A66B;
+  --color-muted: #657080;
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
