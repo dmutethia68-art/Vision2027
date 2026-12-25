@@ -33,7 +33,7 @@ export default function Welcome({ onOpenGoals }: { onOpenGoals: () => void }) {
 
   return <section className="space-y-3">
     <div className="vision-hero">
-      <img src="/vision-abstract.png" alt="" aria-hidden="true" className="vision-hero-art" />
+      <img src={import.meta.env.BASE_URL + 'vision-abstract.png'} alt="" aria-hidden="true" className="vision-hero-art" />
       <div className="vision-hero-shade" aria-hidden="true" />
       <div className="vision-hero-glow" aria-hidden="true" />
       <motion.div className="vision-hero-content" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55 }}>
