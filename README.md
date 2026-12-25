@@ -51,3 +51,4 @@ The floating **AI Coach** uses a local Ollama model. It has no per-message API f
 
 The model download is about 2.5 GB, and Ollama itself needs additional disk space. The speed depends on your computer. The coach connects to Ollama on this computer at localhost:11434. It works with the local planner address. The optional goal-sharing checkbox includes goal titles and progress in requests. Financial records and journal entries are excluded. Chats stay in the current page session and are not included in planner backups.
 
+
